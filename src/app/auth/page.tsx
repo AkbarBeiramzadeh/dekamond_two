@@ -33,7 +33,12 @@ export default function AuthPage() {
         setLoading(true);
         try {
             const res = await fetch("https://randomuser.me/api/?results=1&nat=us");
-            if (!res.ok) throw new Error("Network response was not ok");
+            // if (!res.ok) throw new Error("Network response was not ok");
+            if (!res.ok) {
+                setError("Failed to fetch user data");
+                setLoading(false);
+                return;
+            }
 
             const data = await res.json();
             const user = data.results[0];
