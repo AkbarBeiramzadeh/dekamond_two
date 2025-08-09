@@ -1,0 +1,11 @@
+.authContainer {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+  margin: 5rem auto;
+  gap: 1rem;
+
+  h1 {
+    text-align: center;
+  }
+}
